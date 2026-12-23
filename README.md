@@ -20,7 +20,10 @@ Supply, demand, and profit are often tracked in separate spreadsheets or tables,
 - **Time coverage:** Add the dates covered
 
 DASHBOARD 1 
+<img width="1590" height="711" alt="Mysql 1" src="https://github.com/user-attachments/assets/b4b26c68-a4bd-4fd1-9ccb-d0cd6baeea31" />
 
+DASGBOARD 2
+<img width="1583" height="715" alt="Mysql 2" src="https://github.com/user-attachments/assets/dcdf3f1e-4461-4482-88ca-76ed910cd1d9" />
 
 ## Tools Used
 
